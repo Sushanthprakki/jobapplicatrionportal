@@ -1,0 +1,52 @@
+.job-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.job-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.job-card-top h3 {
+  font-size: 1rem;
+}
+
+.job-type {
+  font-size: 0.75rem;
+  background: #eaf0f6;
+  color: #2c3e50;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.job-company {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.job-salary {
+  font-size: 0.85rem;
+  color: #27ae60;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.btn-primary {
+  padding: 8px 16px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+}

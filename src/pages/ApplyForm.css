@@ -1,0 +1,71 @@
+.sub {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 6px 0 18px;
+}
+
+.btn-back {
+  background: none;
+  border: none;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  padding: 0;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.cover-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.cover-field label {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.cover-field textarea {
+  padding: 9px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: Arial, sans-serif;
+  resize: vertical;
+}
+
+.nav-row {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primary {
+  flex: 2;
+  padding: 11px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+}
+
+.btn-secondary {
+  flex: 1;
+  padding: 11px;
+  background: white;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.error-text {
+  color: red;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
